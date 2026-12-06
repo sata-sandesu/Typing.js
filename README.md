@@ -48,7 +48,7 @@ Set `display: none` on `.typing-cursor` to hide it.
 
 - Text is split into grapheme clusters using `Intl.Segmenter` when available, or Unicode code points otherwise.
 - Empty elements and elements containing nested HTML are left unchanged.
-- The reduced-motion preference displays the full text immediately with a static cursor.
+- Animation runs independently of the reduced-motion preference. Sites that need to disable motion should omit the animation target.
 - The cursor remains static if the Web Animations API is unavailable.
 - The script makes no network requests and collects no data.
 
